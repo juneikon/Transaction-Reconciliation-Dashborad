@@ -1,0 +1,11 @@
+# Transaction Reconciliation System Dependencies
+# Last updated: 2024-01-30
+
+pandas>=1.4.0
+openpyxl>=3.0.9
+sqlite3
+
+# For future enhancements
+# requests>=2.28.0  # For API integrations
+# python-dotenv>=0.19.0  # For environment variables
+# smtplib  # For email notifications (built-in)
